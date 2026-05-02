@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="lib" path="Lib/jmetal-core-5.9.jar"/>
+	<classpathentry kind="lib" path="Lib/jmetal-algorithm-5.9.jar"/>
+	<classpathentry kind="lib" path="Lib/jmetal-problem-5.9.jar"/>
+	<classpathentry kind="lib" path="Lib/jmetal-exec-5.9.jar"/>
+	<classpathentry kind="output" path="out"/>
+</classpath>

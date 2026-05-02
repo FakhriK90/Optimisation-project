@@ -1,0 +1,2095 @@
+????????????????????????????????????????????
+?  NSGA-II | WFG Benchmarks | Spread (?)  ?
+????????????????????????????????????????????
+
+???????? 2 OBJECTIFS (archive = 100) ????????
+InputFacilities crashed reading for file: referenceFronts/WFG1.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG1.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG1.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG1.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG1.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG1.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG1.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG1.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG1.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG1.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG1.2D.pf
+
+[WFG1 — 2 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 0,72s | Worst: 1,38s | Mean: 0,88s ?
+  ??????????????????????????????????????????????????????
+InputFacilities crashed reading for file: referenceFronts/WFG2.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG2.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG2.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG2.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG2.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG2.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG2.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG2.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG2.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG2.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG2.2D.pf
+
+[WFG2 — 2 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 0,62s | Worst: 0,92s | Mean: 0,71s ?
+  ??????????????????????????????????????????????????????
+InputFacilities crashed reading for file: referenceFronts/WFG3.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG3.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG3.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG3.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG3.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG3.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG3.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG3.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG3.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG3.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG3.2D.pf
+
+[WFG3 — 2 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 0,59s | Worst: 0,76s | Mean: 0,66s ?
+  ??????????????????????????????????????????????????????
+InputFacilities crashed reading for file: referenceFronts/WFG4.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG4.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG4.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG4.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG4.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG4.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG4.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG4.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG4.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG4.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG4.2D.pf
+
+[WFG4 — 2 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 0,79s | Worst: 0,93s | Mean: 0,84s ?
+  ??????????????????????????????????????????????????????
+InputFacilities crashed reading for file: referenceFronts/WFG5.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG5.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG5.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG5.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG5.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG5.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG5.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG5.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG5.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG5.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG5.2D.pf
+
+[WFG5 — 2 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 0,78s | Worst: 0,91s | Mean: 0,82s ?
+  ??????????????????????????????????????????????????????
+InputFacilities crashed reading for file: referenceFronts/WFG6.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG6.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG6.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG6.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG6.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG6.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG6.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG6.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG6.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG6.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG6.2D.pf
+
+[WFG6 — 2 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 0,66s | Worst: 0,88s | Mean: 0,78s ?
+  ??????????????????????????????????????????????????????
+InputFacilities crashed reading for file: referenceFronts/WFG7.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG7.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG7.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG7.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG7.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG7.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG7.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG7.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG7.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG7.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG7.2D.pf
+
+[WFG7 — 2 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 0,70s | Worst: 0,86s | Mean: 0,77s ?
+  ??????????????????????????????????????????????????????
+InputFacilities crashed reading for file: referenceFronts/WFG8.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG8.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG8.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG8.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG8.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG8.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG8.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG8.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG8.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG8.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG8.2D.pf
+
+[WFG8 — 2 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 0,65s | Worst: 0,79s | Mean: 0,73s ?
+  ??????????????????????????????????????????????????????
+InputFacilities crashed reading for file: referenceFronts/WFG9.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG9.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG9.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG9.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG9.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG9.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG9.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG9.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG9.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG9.2D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.2D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.2D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:31)
+??  Front de référence non trouvé : referenceFronts/WFG9.2D.pf
+
+[WFG9 — 2 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 0,86s | Worst: 1,13s | Mean: 0,95s ?
+  ??????????????????????????????????????????????????????
+
+???????? 3 OBJECTIFS (archive = 150) ????????
+InputFacilities crashed reading for file: referenceFronts/WFG1.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG1.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG1.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG1.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG1.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG1.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG1.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG1.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG1.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG1.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG1.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG1.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG1.3D.pf
+
+[WFG1 — 3 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 0,83s | Worst: 1,14s | Mean: 0,99s ?
+  ??????????????????????????????????????????????????????
+InputFacilities crashed reading for file: referenceFronts/WFG2.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG2.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG2.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG2.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG2.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG2.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG2.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG2.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG2.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG2.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG2.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG2.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG2.3D.pf
+
+[WFG2 — 3 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 0,88s | Worst: 1,06s | Mean: 0,94s ?
+  ??????????????????????????????????????????????????????
+InputFacilities crashed reading for file: referenceFronts/WFG3.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG3.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG3.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG3.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG3.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG3.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG3.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG3.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG3.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG3.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG3.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG3.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG3.3D.pf
+
+[WFG3 — 3 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 0,71s | Worst: 0,85s | Mean: 0,78s ?
+  ??????????????????????????????????????????????????????
+InputFacilities crashed reading for file: referenceFronts/WFG4.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG4.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG4.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG4.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG4.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG4.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG4.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG4.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG4.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG4.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG4.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG4.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG4.3D.pf
+
+[WFG4 — 3 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 0,87s | Worst: 1,01s | Mean: 0,93s ?
+  ??????????????????????????????????????????????????????
+InputFacilities crashed reading for file: referenceFronts/WFG5.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG5.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG5.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG5.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG5.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG5.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG5.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG5.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG5.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG5.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG5.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG5.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG5.3D.pf
+
+[WFG5 — 3 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 0,87s | Worst: 0,97s | Mean: 0,93s ?
+  ??????????????????????????????????????????????????????
+InputFacilities crashed reading for file: referenceFronts/WFG6.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG6.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG6.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG6.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG6.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG6.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG6.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG6.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG6.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG6.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG6.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG6.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG6.3D.pf
+
+[WFG6 — 3 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 0,86s | Worst: 1,11s | Mean: 0,99s ?
+  ??????????????????????????????????????????????????????
+InputFacilities crashed reading for file: referenceFronts/WFG7.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG7.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG7.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG7.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG7.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG7.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG7.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG7.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG7.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG7.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG7.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG7.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG7.3D.pf
+
+[WFG7 — 3 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 1,03s | Worst: 1,17s | Mean: 1,09s ?
+  ??????????????????????????????????????????????????????
+InputFacilities crashed reading for file: referenceFronts/WFG8.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG8.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG8.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG8.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG8.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG8.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG8.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG8.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG8.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG8.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG8.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG8.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG8.3D.pf
+
+[WFG8 — 3 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 0,73s | Worst: 1,05s | Mean: 0,86s ?
+  ??????????????????????????????????????????????????????
+InputFacilities crashed reading for file: referenceFronts/WFG9.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG9.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG9.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG9.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG9.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG9.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG9.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG9.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG9.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG9.3D.pf
+InputFacilities crashed reading for file: referenceFronts/WFG9.3D.pf
+java.io.FileNotFoundException: referenceFronts\WFG9.3D.pf (Le fichier spécifié est introuvable)
+	at java.base/java.io.FileInputStream.open0(Native Method)
+	at java.base/java.io.FileInputStream.open(FileInputStream.java:185)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:139)
+	at java.base/java.io.FileInputStream.<init>(FileInputStream.java:109)
+	at jmetal.qualityIndicator.util.MetricsUtil.readFront(MetricsUtil.java:47)
+	at projet.NSGAII_WFG_Runner.computeSpread(NSGAII_WFG_Runner.java:125)
+	at projet.NSGAII_WFG_Runner.runExperiment(NSGAII_WFG_Runner.java:95)
+	at projet.NSGAII_WFG_Runner.main(NSGAII_WFG_Runner.java:37)
+??  Front de référence non trouvé : referenceFronts/WFG9.3D.pf
+
+[WFG9 — 3 objectifs]
+  ??????????????????????????????????????????????????????
+  ? Spread ? Best: 179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Worst: -179769313486231570000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000,0000 | Mean: 0,0000 ?
+  ? Temps  ? Best: 1,09s | Worst: 1,54s | Mean: 1,33s ?
+  ??????????????????????????????????????????????????????
